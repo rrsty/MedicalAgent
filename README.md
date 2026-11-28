@@ -1,4 +1,4 @@
-# 🏥 SmartMedicalConsultation 智慧问诊 Agent 系统
+# 🏥 MedicalAgent
 
 <div align="center">
 
