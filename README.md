@@ -1,4 +1,4 @@
-# 🏥 MedicalAgent
+# 🏥 MedicalAgent 用药问诊智能体
 
 <div align="center">
 
